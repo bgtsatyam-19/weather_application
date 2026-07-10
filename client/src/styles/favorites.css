@@ -1,0 +1,120 @@
+/* Favorites Styles */
+
+.favorites-section {
+  margin-top: 40px;
+  animation: slideInUp 0.6s ease-out;
+}
+
+.favorites-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.favorites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.favorite-card {
+  padding: 16px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.favorite-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  border-color: var(--accent-blue);
+}
+
+.favorite-card.sunny {
+  border-color: var(--accent-yellow);
+}
+
+.favorite-card.rainy {
+  border-color: var(--accent-blue);
+}
+
+.favorite-card.cloudy {
+  border-color: var(--text-tertiary);
+}
+
+.favorite-card.snow {
+  border-color: #e0f2fe;
+}
+
+.favorite-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.favorite-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.favorite-remove {
+  background: none;
+  border: none;
+  color: var(--accent-red);
+  cursor: pointer;
+  font-size: 1.25rem;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.favorite-remove:hover {
+  background: var(--accent-red);
+  color: white;
+}
+
+.empty-favorites {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-secondary);
+}
+
+.empty-favorites-icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.empty-favorites-text {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .favorites-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+  }
+
+  .favorite-card {
+    padding: 12px;
+  }
+
+  .favorite-name {
+    font-size: 1rem;
+  }
+}
